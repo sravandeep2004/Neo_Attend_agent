@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        @apply bg-neo-bg text-neo-text transition-colors duration-300 dark:bg-neo-dark-bg dark:text-neo-dark-text font-sans antialiased selection:bg-neo-blue/20 selection:text-neo-blue;
+    }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-track {
+    @apply bg-transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    @apply bg-neo-border dark:bg-neo-dark-border rounded-full hover:bg-neo-subtext transition-colors;
+}
